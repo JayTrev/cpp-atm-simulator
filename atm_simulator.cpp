@@ -1,4 +1,4 @@
-#includde <iostream>
+#include <iostream>
 using namespace std;
 
 void displayMenu();
@@ -76,15 +76,15 @@ void displayMenu() {
     cout << "4. Exit" << endl;
     cout << "------------------" << endl;
  }
-
+//Returns current balance
  double checkBalance(double balance) {
     return balance;
  }
-
+//Adds to balance
  void deposit(double &balance, double amount) {
     balance += amount;
  }
-
+//Subtracts from balance
  void withdraw(double &balance, double amount) {
     balance -= amount;
  }
